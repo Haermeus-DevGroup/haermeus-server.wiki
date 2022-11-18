@@ -13,8 +13,16 @@
 Примерный sql код создания таблицы
 ```sql
 CREATE TABLE IF NOT EXISTS file_reference (
-    id BIGSERIAL PRIMARY KEY,
-    resource_id BIGINT NOT NULL REFERENCES resource (id) ON DELETE CASCADE,
+    id            BIGSERIAL    PRIMARY KEY,
+    resource_id   BIGINT       NOT NULL REFERENCES resource (id) ON DELETE CASCADE,
     relative_path VARCHAR(255) NOT NULL
 );
+```
+Примерный код POJO класса
+```java
+class FileReferenceEntity {
+    Long id;
+    ResourceEntity resource;
+    String relativePath;
+}
 ```
