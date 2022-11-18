@@ -28,7 +28,7 @@ CREATE TABLE IF NOT EXISTS resource (
 ```java
 class ResourceEntity {
     Long id;
-    Section parent;
+    SectionEntity parent;
     String title;
     String content;
     List<FileReferenceEntity> files;
